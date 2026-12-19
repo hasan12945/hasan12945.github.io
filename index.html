@@ -1,20 +1,6 @@
 <!--
-    HASAN — DEVELOPER & PHOTOGRAPHER PORTFOLIO
+    HASAN — DEVELOPER & PHOTOGRAPHER PORTFOLIO - patch 2
 
-    FILE ORGANIZATION
-    - index.html: page content and structure (this file).
-    - assets/css/site.css: colors, typography, layout, responsive styling.
-    - assets/js/site.js: navigation, gallery filters, and lightbox behavior.
-
-    EDITING NOTES
-    - Replace the sample Unsplash image URLs with your own photographs.
-    - Update the email placeholder in the Contact section.
-    - Keep the data-category values on gallery buttons aligned with the filter
-      buttons so the photography filters continue to work.
-    - Keep the IDs used by JavaScript (menu, navlinks, gallery, lightbox, etc.)
-      unchanged unless you also update assets/js/site.js.
-    - This file has been formatted and commented for readability; its content
-      and existing class/ID hooks are intended to remain functionally equivalent.
 -->
 
 <!DOCTYPE html>
@@ -101,13 +87,16 @@
       <a class="btn secondary" href="#photography">
        View photography &nearrow;
       </a>
+      <a aria-label="View resume (PDF)" class="btn secondary" href="assets/HASANCHAURESUME.pdf" rel="noopener noreferrer" target="_blank">
+       View resume &nearrow;
+      </a>
      </div>
      <div class="hero-socials">
       <span class="hero-socials-label">Find me online</span>
       <div class="social-links" aria-label="Social media links">
        <a
         aria-label="Instagram"
-        href="https://www.instagram.com/"
+        href="https://www.instagram.com/ha.s4n/"
         rel="noopener noreferrer"
         target="_blank"
         title="Instagram"
@@ -120,7 +109,7 @@
        </a>
        <a
         aria-label="GitHub"
-        href="https://github.com/"
+        href="https://github.com/hasan12945"
         rel="noopener noreferrer"
         target="_blank"
         title="GitHub"
@@ -131,7 +120,7 @@
        </a>
        <a
         aria-label="LinkedIn"
-        href="https://www.linkedin.com/"
+        href="https://www.linkedin.com/in/hasan-chaudhry-0183431b6/"
         rel="noopener noreferrer"
         target="_blank"
         title="LinkedIn"
@@ -144,13 +133,8 @@
      </div>
     </div>
     <div class="hero-art">
-     <div class="hero-note">
-      A little
-      <br/>
-      bit of both
-     </div>
      <div class="hero-photo">
-      <img alt="Photographer taking a picture in the snow" src="assets/img/photography/IMG_6837.jpg"/>
+      <img alt="Photographer taking a picture in the snow" src="assets/img/photography/optimized/IMG_6837.jpg"/>
       <div class="photo-label">
        A different way of seeing things
       </div>
@@ -310,6 +294,9 @@
          AWS EC2
         </span>
        </div>
+       <a class="btn secondary" href="https://github.com/syedsq/MedusaShopping" rel="noopener noreferrer" target="_blank">
+        View on GitHub &nearrow;
+       </a>
       </article>
       <article class="project">
        <div class="project-top">
@@ -398,6 +385,9 @@
        <span class="chip">JavaScript</span>
        <span class="chip">Responsive Design</span>
       </div>
+      <a class="btn secondary" href="https://github.com/hasan12945/hasan12945.github.io" rel="noopener noreferrer" target="_blank">
+       View source on GitHub &nearrow;
+      </a>
      </dialog>
      <div class="tools-list">
       <div class="eyebrow">
@@ -465,15 +455,21 @@
        Street
       </button>
       <button class="filter" data-filter="automotive">
-       Details
+       Automotive
       </button>
       <button class="filter" data-filter="travel">
        Travel
       </button>
+      <button class="filter" data-filter="people">
+       People
+      </button>
+      <button class="filter" data-filter="wildlife">
+       Wildlife
+      </button>
      </div>
      <div class="gallery" id="gallery">
-      <button aria-label="View Into the turn photo" class="shot wide" data-category="street" data-title="Into the turn">
-       <img alt="Motorcyclist leaning into a turn on a sunlit city street" loading="lazy" src="assets/img/photography/motorcycle.jpg"/>
+      <button aria-label="View Into the turn photo" class="shot" data-category="street" data-title="Into the turn">
+       <img alt="Motorcyclist leaning into a turn on a sunlit city street" loading="lazy" src="assets/img/photography/optimized/motorcycle.jpg"/>
        <span class="shot-label">
         Into the turn
         <small>
@@ -481,8 +477,8 @@
         </small>
        </span>
       </button>
-      <button aria-label="View Quiet on the water photo" class="shot tall" data-category="travel" data-title="Quiet on the water">
-       <img alt="Two kayakers paddling across calm water at dusk" loading="lazy" src="assets/img/photography/kayaks-at-dusk.jpg"/>
+      <button aria-label="View Quiet on the water photo" class="shot" data-category="travel" data-title="Quiet on the water">
+       <img alt="Two kayakers paddling across calm water at dusk" loading="lazy" src="assets/img/photography/optimized/kayaks-at-dusk.jpg"/>
        <span class="shot-label">
         Quiet on the water
         <small>
@@ -491,7 +487,7 @@
        </span>
       </button>
       <button aria-label="View Above the clouds photo" class="shot" data-category="landscape" data-title="Above the clouds">
-       <img alt="Snow-covered mountain peaks seen from above" loading="lazy" src="assets/img/photography/snowy-mountains.jpg"/>
+       <img alt="Snow-covered mountain peaks seen from above" loading="lazy" src="assets/img/photography/optimized/snowy-mountains.jpg"/>
        <span class="shot-label">
         Above the clouds
         <small>
@@ -500,7 +496,7 @@
        </span>
       </button>
       <button aria-label="View Lines in motion photo" class="shot" data-category="automotive" data-title="Lines in motion">
-       <img alt="Colorful sports cars parked in a row" loading="lazy" src="assets/img/photography/sports-cars.jpg"/>
+       <img alt="Colorful sports cars parked in a row" loading="lazy" src="assets/img/photography/optimized/DSC06235.jpg"/>
        <span class="shot-label">
         Lines in motion
         <small>
@@ -508,8 +504,8 @@
         </small>
        </span>
       </button>
-      <button aria-label="View Tide lines photo" class="shot tall" data-category="landscape" data-title="Tide lines">
-       <img alt="Aerial view of surfers and white surf in deep teal water" loading="lazy" src="assets/img/photography/aerial-surf.jpg"/>
+      <button aria-label="View Tide lines photo" class="shot" data-category="landscape" data-title="Tide lines">
+       <img alt="Aerial view of surfers and white surf in deep teal water" loading="lazy" src="assets/img/photography/optimized/aerial-surf.jpg"/>
        <span class="shot-label">
         Tide lines
         <small>
@@ -518,7 +514,7 @@
        </span>
       </button>
       <button aria-label="View Last light at sea photo" class="shot" data-category="travel" data-title="Last light at sea">
-       <img alt="Cargo ships crossing calm water beneath a warm sunset" loading="lazy" src="assets/img/photography/ships-at-sunset.jpg"/>
+       <img alt="Cargo ships crossing calm water beneath a warm sunset" loading="lazy" src="assets/img/photography/optimized/ships-at-sunset.jpg"/>
        <span class="shot-label">
         Last light at sea
         <small>
@@ -526,6 +522,66 @@
         </small>
        </span>
       </button>
+      <button aria-label="View Hidden waterfall photo" class="shot" data-category="landscape" data-title="Hidden waterfall">
+       <img alt="Waterfall tucked into a dark forest" loading="lazy" src="assets/img/photography/optimized/DJI_0309.jpg"/>
+       <span class="shot-label">Hidden waterfall<small>Landscape &middot; Forest</small></span>
+      </button>
+      <button aria-label="View Cabin in winter photo" class="shot" data-category="landscape" data-title="Cabin in winter">
+       <img alt="Snow-covered cabin among pine trees" loading="lazy" src="assets/img/photography/optimized/DJI_0377.jpg"/>
+       <span class="shot-label">Cabin in winter<small>Landscape &middot; Snow</small></span>
+      </button>
+      <button aria-label="View Forest waterfall photo" class="shot" data-category="landscape" data-title="Forest waterfall">
+       <img alt="Waterfall flowing through a forested gorge" loading="lazy" src="assets/img/photography/optimized/DSC01010.jpg"/>
+       <span class="shot-label">Forest waterfall<small>Landscape &middot; Waterfall</small></span>
+      </button>
+      <button aria-label="View Winter road photo" class="shot" data-category="landscape" data-title="Winter road">
+       <img alt="Road winding through a snow-covered forest" loading="lazy" src="assets/img/photography/optimized/DSC01033.jpg"/>
+       <span class="shot-label">Winter road<small>Landscape &middot; Snow</small></span>
+      </button>
+      <button aria-label="View Celebration photo" class="shot" data-category="people" data-title="Celebration">
+       <img alt="Family and friends at an evening celebration" loading="lazy" src="assets/img/photography/optimized/DSC04790.jpg"/>
+       <span class="shot-label">Celebration<small>People &middot; Event</small></span>
+      </button>
+      <button aria-label="View Together at the celebration photo" class="shot" data-category="people" data-title="Together at the celebration">
+       <img alt="Guests sharing a moment during an evening celebration" loading="lazy" src="assets/img/photography/optimized/DSC04865.jpg"/>
+       <span class="shot-label">Together at the celebration<small>People &middot; Event</small></span>
+      </button>
+      <button aria-label="View Contours photo" class="shot" data-category="automotive" data-title="Contours">
+       <img alt="Close-up of a sports car hood" loading="lazy" src="assets/img/photography/optimized/DSC06132.jpg"/>
+       <span class="shot-label">Contours<small>Automotive &middot; Details</small></span>
+      </button>
+      <button aria-label="View Blue on blue photo" class="shot" data-category="automotive" data-title="Blue on blue">
+       <img alt="Blue sports car parked at an event" loading="lazy" src="assets/img/photography/optimized/DSC06694.jpg"/>
+       <span class="shot-label">Blue on blue<small>Automotive &middot; Sports cars</small></span>
+      <button aria-label="View Night lines photo" class="shot" data-category="automotive" data-title="Night lines">
+       <img alt="Dark sports car photographed at night" loading="lazy" src="assets/img/photography/optimized/IMG_0026.jpg"/>
+       <span class="shot-label">Night lines<small>Automotive &middot; Details</small></span>
+      </button>
+      <button aria-label="View Sculpted details photo" class="shot" data-category="automotive" data-title="Sculpted details">
+       <img alt="Close-up of a sports car headlight and bodywork" loading="lazy" src="assets/img/photography/optimized/IMG_0185.jpg"/>
+       <span class="shot-label">Sculpted details<small>Automotive &middot; Details</small></span>
+      </button>
+      <button aria-label="View Winter lookout photo" class="shot" data-category="landscape" data-title="Winter lookout">
+       <img alt="Person looking across a snowy mountain lake" loading="lazy" src="assets/img/photography/optimized/IMG_0297.jpg"/>
+       <span class="shot-label">Winter lookout<small>Landscape &middot; Snow</small></span>
+      </button>
+      <button aria-label="View Field notes photo" class="shot" data-category="wildlife" data-title="Field notes">
+       <img alt="Dog running through a green field" loading="lazy" src="assets/img/photography/optimized/IMG_5386.jpg"/>
+       <span class="shot-label">Field notes<small>Wildlife &middot; Dog</small></span>
+      </button>
+      <button aria-label="View Evening glow photo" class="shot" data-category="travel" data-title="Evening glow">
+       <img alt="Orange sunset over the ocean and shore" loading="lazy" src="assets/img/photography/optimized/IMG_5899.jpg"/>
+       <span class="shot-label">Evening glow<small>Travel &middot; Seascape</small></span>
+      </button>
+      <button aria-label="View Curious observer photo" class="shot" data-category="wildlife" data-title="Curious observer">
+       <img alt="Cat looking out from a wooden ledge" loading="lazy" src="assets/img/photography/optimized/IMG_7080.jpg"/>
+       <span class="shot-label">Curious observer<small>Wildlife &middot; Cat</small></span>
+      </button>
+      <button aria-label="View Electric blue photo" class="shot" data-category="automotive" data-title="Electric blue">
+       <img alt="Blue sports car viewed from the front" loading="lazy" src="assets/img/photography/optimized/IMG_9696.jpg"/>
+       <span class="shot-label">Electric blue<small>Automotive &middot; Details</small></span>
+      </button>
+
      </div>
     </div>
    </section>
@@ -605,37 +661,39 @@
        </div>
       </div>
       <form
-       action="https://formsubmit.co/hasan.chaudhry.12945@gmail.com"
-       class="contact-form"
-       method="POST"
-      >
-       <input name="_subject" type="hidden" value="New Portfolio Contact"/>
+     <form
+  action="https://api.web3forms.com/submit"
+  class="contact-form"
+  method="POST"
+>
+  <input name="access_key" type="hidden" value="9f8054f1-d151-4901-bfb3-c639266f1db5"/>
+  <input name="botcheck" type="checkbox" style="display:none" tabindex="-1" autocomplete="off"/>
 
-       <div class="form-field">
-        <label for="contact-name">Full Name</label>
-        <input id="contact-name" name="name" placeholder="John Smith" required type="text"/>
-       </div>
+  <div class="form-field">
+    <label for="contact-name">Full Name</label>
+    <input id="contact-name" name="name" placeholder="John Smith" required type="text"/>
+  </div>
 
-       <div class="form-field">
-        <label for="contact-email">Email Address</label>
-        <input id="contact-email" name="email" placeholder="john@example.com" required type="email"/>
-       </div>
+  <div class="form-field">
+    <label for="contact-email">Email Address</label>
+    <input id="contact-email" name="email" placeholder="john@example.com" required type="email"/>
+  </div>
 
-       <div class="form-field">
-        <label for="contact-subject">Subject</label>
-        <input id="contact-subject" name="subject" placeholder="What would you like to discuss?" required type="text"/>
-       </div>
+  <div class="form-field">
+    <label for="contact-subject">Subject</label>
+    <input id="contact-subject" name="subject" placeholder="What would you like to discuss?" required type="text"/>
+  </div>
 
-       <div class="form-field">
-        <label for="contact-message">Message</label>
-        <textarea
-         id="contact-message"
-         name="message"
-         placeholder="Write your message here..."
-         required
-         rows="5"
-        ></textarea>
-       </div>
+  <div class="form-field">
+    <label for="contact-message">Message</label>
+    <textarea
+      id="contact-message"
+      name="message"
+      placeholder="Write your message here..."
+      required
+      rows="5"
+    ></textarea>
+  </div>
 
        <button class="btn primary" type="submit">Send Message &nearrow;</button>
       </form>
@@ -650,7 +708,7 @@
     </span>
     <span>
      SOFTWARE &times; PHOTOGRAPHY &middot; SAN ANTONIO, TX
-    </span>
+    </spans>
    </div>
   </footer>
   <div aria-label="Expanded photograph" aria-modal="true" class="lightbox" id="lightbox" role="dialog">
