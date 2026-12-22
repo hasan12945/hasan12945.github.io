@@ -34,7 +34,7 @@
       About
      </a>
      <a href="#development">
-      Development
+      Software Development
      </a>
      <a href="#photography">
       Photography
@@ -82,7 +82,7 @@
      </div>
      <div class="actions">
       <a class="btn primary" href="#development">
-       Explore development &nearrow;
+       Explore software development &nearrow;
       </a>
       <a class="btn secondary" href="#photography">
        View photography &nearrow;
@@ -270,10 +270,17 @@
         <span>
          Web application &middot; E-commerce
         </span>
-        <span>
-         01
-        </span>
        </div>
+       <a
+        aria-label="Open Medusa Gym project on GitHub"
+        class="project-link"
+        href="https://github.com/syedsq/MedusaShopping"
+        rel="noopener noreferrer"
+        target="_blank"
+        title="Open project"
+       >
+        &nearrow;
+       </a>
        <h3>
         Medusa Gym
        </h3>
@@ -303,9 +310,6 @@
         <span>
          In progress &middot; Portfolio project
         </span>
-        <span>
-         02
-        </span>
        </div>
        <h3>
         Inventory &amp; Returns System
@@ -325,33 +329,82 @@
         </span>
        </div>
       </article>
-      <button
-       aria-haspopup="dialog"
-       aria-label="View Personal Portfolio project details"
-       class="project project-button"
-       data-dialog-open="project-personal-portfolio"
-       type="button"
-      >
-       <span class="project-top">
-        <span>Web development &middot; In progress</span>
-        <span>03</span>
-       </span>
-       <span class="project-button-title">Personal Portfolio</span>
-       <span class="project-button-subtitle">Developer &amp; Photography Portfolio</span>
-       <span class="project-button-description">
-        A portfolio website combining software projects, technical skills, a photography gallery, and creative services.
-       </span>
-       <span class="skills">
-        <span class="chip">HTML</span>
-        <span class="chip">CSS</span>
-        <span class="chip">JavaScript</span>
-        <span class="chip">Responsive Design</span>
-       </span>
-       <span class="project-button-footer">
-        <span>Project details</span>
-        <span aria-hidden="true">&nearrow;</span>
-       </span>
-      </button>
+      <article class="project">
+       <a
+        aria-label="Open Personal Portfolio project on GitHub"
+        class="project-link"
+        href="https://github.com/hasan12945/hasan12945.github.io"
+        rel="noopener noreferrer"
+        target="_blank"
+        title="Open project"
+       >
+        &nearrow;
+       </a>
+       <button
+        aria-haspopup="dialog"
+        aria-label="View Personal Portfolio project details"
+        class="project-button"
+        data-dialog-open="project-personal-portfolio"
+        type="button"
+       >
+        <span class="project-top">
+         <span>Web development &middot; In progress</span>
+        </span>
+        <span class="project-button-title">Personal Portfolio</span>
+        <span class="project-button-subtitle">Developer &amp; Photography Portfolio</span>
+        <span class="project-button-description">
+         A portfolio website combining software projects, technical skills, a photography gallery, and creative services.
+        </span>
+        <span class="skills">
+         <span class="chip">HTML</span>
+         <span class="chip">CSS</span>
+         <span class="chip">JavaScript</span>
+         <span class="chip">Responsive Design</span>
+        </span>
+        <span class="project-button-footer">
+         <span>Project details</span>
+         <span aria-hidden="true">&nearrow;</span>
+        </span>
+       </button>
+      </article>
+      <article class="project">
+       <a
+        aria-label="Open Job Application Tracker project on GitHub"
+        class="project-link"
+        href="https://github.com/hasan12945/Job-Application-tracker"
+        rel="noopener noreferrer"
+        target="_blank"
+        title="Open project"
+       >
+        &nearrow;
+       </a>
+       <button
+        aria-haspopup="dialog"
+        aria-label="View Job Application Tracker project details"
+        class="project-button"
+        data-dialog-open="project-job-tracker"
+        type="button"
+       >
+        <span class="project-top">
+         <span>Full-stack web application &middot; Python</span>
+        </span>
+        <span class="project-button-title">Job Application Tracker</span>
+        <span class="project-button-subtitle">Local Flask &amp; SQLite application</span>
+        <span class="project-button-description">
+         A command-line and browser-based tracker for organizing applications, statuses, follow-ups, job links, and search results.
+        </span>
+        <span class="skills">
+         <span class="chip">Python</span>
+         <span class="chip">Flask</span>
+         <span class="chip">SQLite</span>
+         <span class="chip">HTML / CSS</span>
+        </span>
+        <span class="project-button-footer">
+         <span>Project details</span>
+         <span aria-hidden="true">&nearrow;</span>
+        </span>
+       </button>
+      </article>
      </div>
      <dialog
       aria-labelledby="portfolio-title"
@@ -386,6 +439,44 @@
        <span class="chip">Responsive Design</span>
       </div>
       <a class="btn secondary" href="https://github.com/hasan12945/hasan12945.github.io" rel="noopener noreferrer" target="_blank">
+       View source on GitHub &nearrow;
+      </a>
+     </dialog>
+     <dialog
+      aria-labelledby="job-tracker-title"
+      class="project-dialog"
+      id="project-job-tracker"
+     >
+      <button
+       aria-label="Close project details"
+       class="project-dialog-close"
+       type="button"
+      >
+       &times;
+      </button>
+      <span class="eyebrow">Python &middot; Full-stack web application</span>
+      <h3 id="job-tracker-title">Job Application Tracker</h3>
+      <p class="project-dialog-subtitle">Local Flask &amp; SQLite application</p>
+      <p>
+       A practical application for managing a job search in one place. It supports both a command-line interface and a local web interface backed by the same SQLite database.
+      </p>
+      <h4>Features</h4>
+      <ul>
+       <li>Add, edit, update, search, filter, and delete job applications.</li>
+       <li>Track wishlist, applied, interview, offer, and rejected statuses.</li>
+       <li>Store application dates, follow-up dates, job links, and notes.</li>
+       <li>Includes a Flask interface and a command-line workflow.</li>
+      </ul>
+      <h4>Technologies</h4>
+      <div class="skills">
+       <span class="chip">Python</span>
+       <span class="chip">Flask</span>
+       <span class="chip">Flask-WTF</span>
+       <span class="chip">SQLite</span>
+       <span class="chip">HTML / CSS</span>
+       <span class="chip">Python unittest</span>
+      </div>
+      <a class="btn secondary" href="https://github.com/hasan12945/Job-Application-tracker" rel="noopener noreferrer" target="_blank">
        View source on GitHub &nearrow;
       </a>
      </dialog>
